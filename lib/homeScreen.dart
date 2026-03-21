@@ -268,7 +268,9 @@ class _homeScreenState extends State<homeScreen> {
                                                                    radius: 18,
                                                                    child:IconButton(onPressed: (){
                                                                      setState(() {
-                                                                       counts[index]--;
+                                                                       if(counts[index]>0){
+                                                                         counts[index]--;
+                                                                       }
                                                                      });
                                                                    }, icon: Center(child: Icon(Icons.remove,color: Colors.black,)),),
 
